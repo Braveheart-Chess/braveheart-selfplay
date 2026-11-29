@@ -14,6 +14,13 @@ updates:
       interval: weekly
     commit-message:
       prefix: chore(deps)
+    # braveheart-core and braveheart-search come from one repo and one tag, and
+    # must move together. Bumped one at a time, they leave two copies of core
+    # in the build and it stops compiling (see #34 and #35).
+    groups:
+      braveheart-engine:
+        patterns:
+          - "braveheart-*"
   - package-ecosystem: npm
     directory: /
     schedule:
