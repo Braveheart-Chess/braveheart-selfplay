@@ -2,7 +2,7 @@ name: Relabel
 
 # Re-score stored self-play positions with this commit's default net, keeping
 # every original label (docs/relabel.md). Each task runs ci/relabel-task.sh on
-# a dedicated instance through jaws's remote-task workflow
+# a dedicated instance through JWall Engineering's remote-task workflow
 # (the `relabel` profile in jaws.yaml: spot, read selfplay/,
 # write selfplay/relabel/). The labels go to
 # selfplay/relabel/<net id>-n<nodes>/gen=N/..., beside and never over the
@@ -110,7 +110,7 @@ jobs:
       fail-fast: false
       matrix:
         include: ${{ fromJSON(needs.plan.outputs.tasks) }}
-    uses: Jaws-Platform/jaws/.github/workflows/remote-task.yml@v0.76.0
+    uses: JWall-Engineering/platform/.github/workflows/remote-task.yml@live
     with:
       project: braveheart-selfplay
       profile: relabel
