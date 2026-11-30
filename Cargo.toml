@@ -7,7 +7,7 @@ description = "Braveheart's self-play data: datagen, relabel and the datagen aud
 edition = "2024"
 rust-version = "1.85"
 license = "MIT"
-authors = ["Jimmy Wallace"]
+authors = ["JWall Engineering LLC"]
 repository = "https://github.com/Braveheart-Chess/braveheart-selfplay"
 publish = false
 
