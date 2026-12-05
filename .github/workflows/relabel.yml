@@ -80,9 +80,9 @@ jobs:
               [ "$s" -lt "$INSTANCES" ] || { echo "::error::slot $s is not a task of $INSTANCES (they count from 0)"; exit 1; }
             done
           fi
-          bucket=$(yq -r '[.components[] | select(.kind == "dataset")][0].bucket // ""' jaws.yaml)
+          bucket=$(<ci/positions-bucket)
           prefix=$(yq -r '[.components[] | select(.kind == "dataset")][0].prefix // ""' jaws.yaml)
-          [ -n "$bucket" ] && [ -n "$prefix" ] || { echo "::error::no dataset component in jaws.yaml"; exit 1; }
+          [ -n "$bucket" ] && [ -n "$prefix" ] || { echo "::error::ci/positions-bucket or the dataset prefix in jaws.yaml is empty"; exit 1; }
           root="s3://$bucket/${prefix%/}/selfplay"
           tasks=$(jq -cn --arg d "$root/v1" --arg l "$root/relabel" --arg g "$GENERATIONS" --argjson n "$INSTANCES" --arg m "$MINUTES" --arg nodes "$NODES" --arg s "$SLOTS" \
             '($s | if . == "" then null else split(",") | map(tonumber) end) as $only
