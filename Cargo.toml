@@ -36,8 +36,8 @@ path = "src/bin/datagen_audit.rs"
 # braveheart-core, and if the tags differ Cargo builds two cores whose types
 # don't match, so nothing compiles. Dependabot bumps them together through the
 # braveheart-engine group in .github/dependabot.yml.
-braveheart-core = { git = "https://github.com/Braveheart-Chess/braveheart", tag = "v0.55.1" }
-braveheart-search = { git = "https://github.com/Braveheart-Chess/braveheart", tag = "v0.55.1" }
+braveheart-core = { git = "https://github.com/Braveheart-Chess/braveheart", tag = "v0.55.3" }
+braveheart-search = { git = "https://github.com/Braveheart-Chess/braveheart", tag = "v0.55.3" }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 sha2 = "0.11"
