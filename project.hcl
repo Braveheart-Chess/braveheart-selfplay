@@ -1,4 +1,4 @@
-contract_version = "0.10.0"
+contract_version = "0.16.0"
 project          = "braveheart-selfplay"
 
 resource "positions" {
