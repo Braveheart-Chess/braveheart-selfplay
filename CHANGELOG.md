@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.6.0](https://github.com/Braveheart-Chess/braveheart-selfplay/compare/v0.5.3...v0.6.0) (2026-12-13)
+
+
+### ⚠ BREAKING CHANGES
+
+* **infra:** move the positions request into .jaws
+
+### Features
+
+* **infra:** move the positions request into .jaws ([16c525f](https://github.com/Braveheart-Chess/braveheart-selfplay/commit/16c525f8a3042c42aecde5c64d4ebf0bd5b660fe))
+
 ## [0.5.3](https://github.com/Braveheart-Chess/braveheart-selfplay/compare/v0.5.2...v0.5.3) (2026-11-30)
 
 
