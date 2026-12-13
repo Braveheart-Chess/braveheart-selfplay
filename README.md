@@ -162,7 +162,7 @@ shard was made. Positions are kept only when they're quiet: not in check, a
 best move that isn't a capture or promotion, and no mate score.
 
 ```text
-s3://jaws-braveheart-selfplay-positions/data/selfplay/
+s3://braveheart-selfplay-positions/data/selfplay/
   v1/gen=N/run=R/task=T/          the originals, Hive-partitioned
     positions/  games/  manifests/  task.json
   relabel/<label set id>/gen=N/   other label sets, the same layout
@@ -253,7 +253,8 @@ and the run goes in [docs/datasets.md](docs/datasets.md).
 | `tests/` | The golden fingerprints, provenance, datagen and relabel tests |
 | `datagen.toml` | The settings datagen plays with, and the audit's bars |
 | `ci/` | The cloud tasks, the campaign managers and the audit scripts |
-| `jaws.yaml` | The infrastructure: the task runner's instances and the dataset bucket |
+| [`.jaws/project.hcl`](.jaws/project.hcl) | Production positions bucket and [JAWS validation](.jaws/README.md) |
+| [`jaws.yaml`](jaws.yaml) | V1 task profiles and dataset prefix. The jobs read the bucket from [ci/positions-bucket](ci/positions-bucket). |
 
 | Document | What it covers |
 |:--|:--|

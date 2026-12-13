@@ -19,6 +19,7 @@ cargo clippy --all-targets --all-features --locked -- -D warnings
 cargo test --locked
 python3 ci/test-relabel-manager.py
 python3 ci/test-datagen-manager.py
+python3 .jaws/test_project.py
 npm ci && npm test
 ```
 

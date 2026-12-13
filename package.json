@@ -2,6 +2,7 @@
   "name": "braveheart-selfplay",
   "version": "0.0.0",
   "private": true,
+  "files": [],
   "description": "Tooling for commit message linting. The data pipeline itself is Rust and Python; see README.md.",
   "type": "module",
   "scripts": {
