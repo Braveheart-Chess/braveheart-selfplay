@@ -86,6 +86,8 @@ jobs:
       - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
+      - name: Check the JAWS positions request and job destination
+        run: python3 .jaws/test_project.py
       # Includes tests/golden.rs: the same seeds still make the engine's data.
       - run: cargo test --locked
       - name: Unit test the relabel manager's decisions

@@ -2,3 +2,10 @@
 node_modules/
 __pycache__/
 .jaws/
+
+# Allow only the reviewed request, guide and local check among JAWS run files.
+!/.jaws/
+/.jaws/*
+!/.jaws/project.hcl
+!/.jaws/README.md
+!/.jaws/test_project.py

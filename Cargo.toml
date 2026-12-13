@@ -10,6 +10,7 @@ license = "MIT"
 authors = ["JWall Engineering LLC"]
 repository = "https://github.com/Braveheart-Chess/braveheart-selfplay"
 publish = false
+exclude = ["/.jaws/"]
 
 [lib]
 name = "braveheart_selfplay"
