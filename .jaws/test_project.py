@@ -16,7 +16,7 @@ class PositionsTest(unittest.TestCase):
 
         # Snapshot the small reviewed request, allowing indentation changes.
         expected = """
-            contract_version = "0.16.0"
+            contract_version = "0.18.0"
             project = "braveheart-selfplay"
             resource "positions" {
                 uses = "private-bucket"
